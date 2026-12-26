@@ -26,7 +26,7 @@ RUN dotnet publish -c Release -o /app -a $TARGETARCH \
     --self-contained false --no-restore
 
 # Runtime stage
-FROM mcr.microsoft.com/dotnet/runtime:8.0@sha256:60d11c2be381e7f90b8bd984472dd2432933858aba55087d5936980cf2071d5a AS runtime
+FROM mcr.microsoft.com/dotnet/runtime:8.0.33@sha256:09f71a9459e260fe4bab0528f0bd9bfbfed7c8330bed3aa5b665281760205bec AS runtime
 
 RUN apt-get update \
     && apt-get upgrade -y \
