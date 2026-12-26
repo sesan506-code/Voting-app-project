@@ -2,7 +2,7 @@
 
 A containerized voting application deployed to a local Kubernetes cluster using Helm, with automated image building, security scanning, publishing, and deployment through GitHub Actions.
 
-**Repository:** [chidimma-okoli/voting-app](https://github.com/chidimma-okoli/voting-app)
+**Repository:** [sesan506-code/Voting-app-project](https://github.com/sesan506-code/Voting-app-project)
 
 ## Project Overview
 

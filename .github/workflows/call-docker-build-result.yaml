@@ -15,7 +15,7 @@ jobs:
       dockerhub-enable: false
       ghcr-enable: true
       comment-enable: false
-      image-names: ghcr.io/chidimma-okoli/voting-app-result
+      image-names: ghcr.io/sesan506-code/Voting-app-project-result
       tag-rules: |
         type=raw,value=latest,enable=${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
         type=sha,format=long

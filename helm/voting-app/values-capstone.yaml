@@ -2,7 +2,7 @@
 vote:
   replicaCount: 1
   image:
-    repository: ghcr.io/chidimma-okoli/voting-app-vote
+    repository:  ghcr.io/sesan506-code/Voting-app-project-vote
     tag: "816e0a870a8fe1100a5cbe292546458bd1a639d1"
     pullPolicy: IfNotPresent
   service:
@@ -14,7 +14,7 @@ vote:
 result:
   replicaCount: 1
   image:
-    repository: ghcr.io/chidimma-okoli/voting-app-result
+    repository:  ghcr.io/sesan506-code/Voting-app-project-result
     tag: "816e0a870a8fe1100a5cbe292546458bd1a639d1"
     pullPolicy: IfNotPresent
   service:
@@ -26,7 +26,7 @@ result:
 worker:
   replicaCount: 1
   image:
-    repository: ghcr.io/chidimma-okoli/voting-app-worker
+    repository: ghcr.io/sesan506-code/Voting-app-project-worker
     tag: "816e0a870a8fe1100a5cbe292546458bd1a639d1"
     pullPolicy: IfNotPresent
 
