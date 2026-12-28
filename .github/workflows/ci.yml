@@ -114,7 +114,7 @@ jobs:
 
     steps:
       - name: Download scanned image artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: image-*
           path: /tmp/scanned-images
